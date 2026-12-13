@@ -34,7 +34,7 @@
 
 ---
 
-## 个人项目
+## 精选
 
 <p align="center">
   <a href="https://github.com/icatw/uml-mcp">
@@ -45,8 +45,8 @@
   </a>
 </p>
 <p align="center">
-  <a href="https://github.com/icatw/TabMaster-Pro">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=icatw&repo=TabMaster-Pro&theme=transparent&hide_border=true" alt="TabMaster-Pro" />
+  <a href="https://github.com/stablyai/orca">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=stablyai&repo=orca&theme=transparent&hide_border=true" alt="orca" />
   </a>
 </p>
 
@@ -54,7 +54,7 @@
 |------|------|
 | [uml-mcp](https://github.com/icatw/uml-mcp) | FastMCP 服务，给 AI 助手做 PlantUML 渲染 |
 | [ai-cr-tool](https://github.com/icatw/ai-cr-tool) | Go 写的 AI 代码评审助手 |
-| [TabMaster-Pro](https://github.com/icatw/TabMaster-Pro) | Chrome 标签管理扩展（Vue 3 + TypeScript + MV3） |
+| [stablyai/orca](https://github.com/stablyai/orca) | 参与贡献：配置路径与中文 i18n 相关修复 |
 
 ---
 
@@ -79,7 +79,7 @@ AI / 工具：MCP · Agent 周边 · 代码评审自动化
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=icatw&theme=github-compact&hide_border=true&area=true" alt="活动图" />
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=icatw&theme=github-compact&hide_border=true&area=true" alt="活动图" />
 </p>
 
 ---
